@@ -25,17 +25,17 @@ My research bridges **trustworthy AI systems** and **statistical scientific comp
 
 Full bibliography, abstracts, and BibTeX entries are maintained at **[preet-baxi.com/publications.html](https://www.preet-baxi.com/publications.html)**.
 
-1. **Prompt Injection Attacks in Automated Résumé Screening with Large Language Models**  
+1. **Prompt Injection in Automated Résumé Screening with Large Language Models: Single and Multi-Injection Settings**  
    **Preet Baxi**, Jiannan Xu, Jane Yi Jiang, Stefanus Jasin  
    *Findings of the Association for Computational Linguistics: ACL 2026*, pp. 2942–2953  
    [ACL Anthology](https://aclanthology.org/2026.findings-acl.142/) · [DOI: 10.18653/v1/2026.findings-acl.142](https://doi.org/10.18653/v1/2026.findings-acl.142) · [arXiv:2606.27287](https://arxiv.org/abs/2606.27287) · [Project Page](https://www.preet-baxi.com/research/prompt-injection-screening.html) · [Code](https://github.com/preetb1199/Prompt_Injection_ACL26)
 
-2. **Monitoring of continuous-wave hardware injections during LIGO's fourth observing run**  
+2. **Monitoring of continuous-wave hardware injections in LIGO interferometers during the O4 observing run**  
    **Preet Baxi**, Jessica Leviton, Eilam Morag, Matthew Pitkin, Keith Riles  
    *Classical and Quantum Gravity*, 43(13), 135019 (2026)  
    [DOI: 10.1088/1361-6382/ae7adb](https://doi.org/10.1088/1361-6382/ae7adb) · [arXiv:2601.09918](https://arxiv.org/abs/2601.09918) · [Project Page](https://www.preet-baxi.com/research/ligo-monitoring.html)
 
-3. **Detectability of gravitational higher modes in the third-generation detectors**  
+3. **Detectability of gravitational higher order modes in the third-generation era**  
    Divyajyoti, **Preet Baxi**, Chandra Kant Mishra, K. G. Arun  
    *Physical Review D*, 104(8), 084080 (2021)  
    [DOI: 10.1103/PhysRevD.104.084080](https://doi.org/10.1103/PhysRevD.104.084080) · [arXiv:2103.03241](https://arxiv.org/abs/2103.03241)
