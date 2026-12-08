@@ -7,18 +7,17 @@ Researching **AI Safety**, **Agentic AI & Runtime Security**, **Statistically Va
 
 ---
 
-## Research Agenda
+## Research Agenda & Live Project Sites
 
 My research bridges **trustworthy AI systems** and **statistical scientific computing**—studying how frontier models and tool-using agents fail under adversarial inputs, distribution shifts, or imperfect evaluation signals, and designing principled, verifiable mechanisms to secure, audit, and post-train them.
 
-| Area | Focus & Projects |
+| Area | Focus & Public Project Pages |
 |---|---|
-| **Agentic AI & Runtime Security** | Fail-closed execution boundaries, provenance taint tracking, and policy enforcement for tool-using agents — [**AgentSentry**](https://www.preet-baxi.com/research/agentsentry.html) |
-| **Indirect Prompt Injection & Applied Safety** | Empirical evaluation and adaptive red teaming of prompt injection in high-stakes LLM pipelines — [**Prompt Injection in LLM Résumé Screening (Findings of ACL 2026)**](https://www.preet-baxi.com/research/prompt-injection-screening.html) ([Code](https://github.com/preetb1199/Prompt_Injection_ACL26)), [**Gaming the Gatekeeper**](https://www.preet-baxi.com/research/gaming-the-gatekeeper.html) |
-| **LLM Evaluation & Statistical Reliability** | Label-efficient human-grounded judge auditing (PPI++), probability calibration vs. discrimination under input corruption, and budget-aware judge routing — [**MetaAudit**](https://www.preet-baxi.com/research/metaaudit.html), [**CORA**](https://www.preet-baxi.com/research/cora.html), [**Cost-Aware Routing of LLM Judges**](https://www.preet-baxi.com/research/cost-aware-llm-judges.html) |
-| **LLM-Guided Decision & Policy Discovery** | Evolutionary program synthesis with optimizer-in-the-loop feedback and admissibility safeguards — [**AIPS (arXiv:2609.08071)**](https://arxiv.org/abs/2609.08071) ([Code](https://github.com/preetb1199/AHD4Inventory)) |
-| **Safety Post-Training & Agentic RL** | SFT/DPO safety alignment with quantitative release gating and verifiable-reward reinforcement learning for long-horizon tool-using agents — [**RAI-Gate**](https://www.preet-baxi.com/research/rai-gate.html), [**OpsAgent-RL**](https://www.preet-baxi.com/research/opsagent-rl.html) |
-| **Gravitational-Wave Physics (LIGO)** | Continuous-wave hardware injection monitoring in LIGO Observing Run 4, semi-coherent CW search statistics, and third-generation detector astrophysics — [**LIGO O4 CW Monitoring (CQG 2026)**](https://www.preet-baxi.com/research/ligo-monitoring.html), [**`CalculateSNRg_Python`**](https://github.com/preetb1199/CalculateSNRg_Python) |
+| **LLM Evaluation & Statistical Reliability** | Label-efficient human-grounded judge auditing (PPI++), calibration vs. discrimination under input corruption, and sequential LLM orchestration — [**MetaAudit**](https://www.preet-baxi.com/MetaAudit/) ([Code](https://github.com/preetb1199/MetaAudit)), [**CORA**](https://www.preet-baxi.com/CORA/) ([Code](https://github.com/preetb1199/CORA)), [**Cost-Efficient LLM Orchestration**](https://www.preet-baxi.com/cost-efficient-llm-orchestration/) ([Code](https://github.com/preetb1199/cost-efficient-llm-orchestration)) |
+| **Indirect Prompt Injection & Applied Safety** | Empirical evaluation of single- and multi-attacker prompt injection in high-stakes LLM pipelines — [**Prompt Injection in LLM Résumé Screening (Findings of ACL 2026)**](https://www.preet-baxi.com/Prompt_Injection_ACL26/) ([Code](https://github.com/preetb1199/Prompt_Injection_ACL26)) |
+| **LLM-Guided Decision & Policy Discovery** | Evolutionary program synthesis with optimizer-in-the-loop feedback for lost-sales inventory control — [**AHD4Inventory / AIPS (arXiv:2609.08071)**](https://www.preet-baxi.com/AHD4Inventory/) ([Code](https://github.com/preetb1199/AHD4Inventory)) |
+| **Gravitational-Wave Physics (LIGO)** | Continuous-wave hardware-injection monitoring in LIGO O4, semi-coherent CW search statistics, and third-generation detector astrophysics — [**LIGO O4 CW Monitoring (CQG 2026)**](https://www.preet-baxi.com/cw-templated-pipeline/) ([Code](https://github.com/preetb1199/cw-templated-pipeline)), [**`CalculateSNRg_Python`**](https://github.com/preetb1199/CalculateSNRg_Python) |
+| **Active Research (Baselines Staged)** | Pre-execution runtime security for tool-using agents (**AgentSentry**), truth-constrained strategic robustness (**Gaming the Gatekeeper**), and safety post-training / verifiable-reward RL (**RAI-Gate**, **OpsAgent-RL**) — see [**Research Directory**](https://www.preet-baxi.com/research/#upcoming) |
 
 ---
 
@@ -29,12 +28,12 @@ Full bibliography, abstracts, and BibTeX entries are maintained at **[preet-baxi
 1. **Prompt Injection in Automated Résumé Screening with Large Language Models: Single and Multi-Injection Settings**
    **Preet Baxi**, Jiannan Xu, Jane Yi Jiang, Stefanus Jasin
    *Findings of the Association for Computational Linguistics: ACL 2026*, pp. 2942–2953
-   [ACL Anthology](https://aclanthology.org/2026.findings-acl.142/) · [DOI: 10.18653/v1/2026.findings-acl.142](https://doi.org/10.18653/v1/2026.findings-acl.142) · [arXiv:2606.27287](https://arxiv.org/abs/2606.27287) · [Project Page](https://www.preet-baxi.com/research/prompt-injection-screening.html) · [Code](https://github.com/preetb1199/Prompt_Injection_ACL26)
+   [ACL Anthology](https://aclanthology.org/2026.findings-acl.142/) · [DOI: 10.18653/v1/2026.findings-acl.142](https://doi.org/10.18653/v1/2026.findings-acl.142) · [arXiv:2606.27287](https://arxiv.org/abs/2606.27287) · [Project Page](https://www.preet-baxi.com/Prompt_Injection_ACL26/) · [Code](https://github.com/preetb1199/Prompt_Injection_ACL26)
 
 2. **Monitoring of continuous-wave hardware injections in LIGO interferometers during the O4 observing run**
    **Preet Baxi**, Jessica Leviton, Eilam Morag, Matthew Pitkin, Keith Riles
    *Classical and Quantum Gravity*, 43(13), 135019 (2026)
-   [DOI: 10.1088/1361-6382/ae7adb](https://doi.org/10.1088/1361-6382/ae7adb) · [arXiv:2601.09918](https://arxiv.org/abs/2601.09918) · [Project Page](https://www.preet-baxi.com/research/ligo-monitoring.html)
+   [DOI: 10.1088/1361-6382/ae7adb](https://doi.org/10.1088/1361-6382/ae7adb) · [arXiv:2601.09918](https://arxiv.org/abs/2601.09918) · [Project Page](https://www.preet-baxi.com/cw-templated-pipeline/) · [Code](https://github.com/preetb1199/cw-templated-pipeline)
 
 3. **Detectability of gravitational higher order modes in the third-generation era**
    Divyajyoti, **Preet Baxi**, Chandra Kant Mishra, K. G. Arun
@@ -45,20 +44,24 @@ Full bibliography, abstracts, and BibTeX entries are maintained at **[preet-baxi
 
 1. **Automated Design of Inventory Policy with Large Language Models: An Exploratory Study**
    Fenghua Yang, **Preet Baxi**, Yi Zhang, Stefanus Jasin, Yanzhe Lei, Mo Liu, Parshan Pakiman
-   *Under review at Management Science* · [arXiv:2609.08071](https://arxiv.org/abs/2609.08071) · [Code](https://github.com/preetb1199/AHD4Inventory)
+   *Under review at Management Science* · [arXiv:2609.08071](https://arxiv.org/abs/2609.08071) · [Project Page](https://www.preet-baxi.com/AHD4Inventory/) · [Code](https://github.com/preetb1199/AHD4Inventory)
 
 2. **Sequential Sampling for Binary Classification: Two LLMs are (Almost) All You Need**
    Guokai Li, Jiaxin (Alys) Liang, Mo Liu, Yanzhe (Murray) Lei, Stefanus Jasin, Fenghua Yang, **Preet Baxi**
-   *Under review at Management Science* · [arXiv:2604.01086](https://arxiv.org/abs/2604.01086) · [Project Page](https://www.preet-baxi.com/research/cost-aware-llm-judges.html)
+   *Under review at Management Science* · [arXiv:2604.01086](https://arxiv.org/abs/2604.01086) · [Project Page](https://www.preet-baxi.com/cost-efficient-llm-orchestration/) · [Code](https://github.com/preetb1199/cost-efficient-llm-orchestration)
 
 ---
 
 ## Featured Open Repositories
 
-- **[`Prompt_Injection_ACL26`](https://github.com/preetb1199/Prompt_Injection_ACL26)** — Experiment, rank-remapping, Welch statistical testing, and paper figure-generation pipeline for Findings of ACL 2026.
-- **[`AHD4Inventory`](https://github.com/preetb1199/AHD4Inventory)** — LLM-guided evolutionary program-synthesis pipeline for automated inventory policy discovery (`arXiv:2609.08071`).
-- **[`CalculateSNRg_Python`](https://github.com/preetb1199/CalculateSNRg_Python)** — Python implementation of a grouped semi-coherent continuous-wave gravitational-wave search method for SNR, detection statistics, and template spacings.
-- **[`preetb1199.github.io`](https://github.com/preetb1199/preetb1199.github.io)** — Source repository for [www.preet-baxi.com](https://www.preet-baxi.com/) with interactive research explainers and automated SEO/metadata regression checks.
+- **[`MetaAudit`](https://github.com/preetb1199/MetaAudit)** ([Site](https://www.preet-baxi.com/MetaAudit/)) — Finite-population PPI++ auditing, size-matched certification, and forensic evaluation of LLM-as-a-judge pipelines (`v4.0.0`).
+- **[`CORA`](https://github.com/preetb1199/CORA)** ([Site](https://www.preet-baxi.com/CORA/)) — Event-driven reliability harness for LLM calibration, OOD corruption detection, and closed-loop risk (`v1.0.0`).
+- **[`Prompt_Injection_ACL26`](https://github.com/preetb1199/Prompt_Injection_ACL26)** ([Site](https://www.preet-baxi.com/Prompt_Injection_ACL26/)) — Experiment, rank-remapping, Welch testing, and paper figure pipeline for Findings of ACL 2026.
+- **[`cw-templated-pipeline`](https://github.com/preetb1199/cw-templated-pipeline)** ([Site](https://www.preet-baxi.com/cw-templated-pipeline/)) — Strictly typed coherent frequency-domain matched-filter pipeline for LIGO O4 CW hardware-injection verification.
+- **[`cost-efficient-llm-orchestration`](https://github.com/preetb1199/cost-efficient-llm-orchestration)** ([Site](https://www.preet-baxi.com/cost-efficient-llm-orchestration/)) — Python/C99 Bayesian sequential sampling, 82M-path Monte Carlo, and 1D/2D Bellman DP framework (`arXiv:2604.01086`).
+- **[`AHD4Inventory`](https://github.com/preetb1199/AHD4Inventory)** ([Site](https://www.preet-baxi.com/AHD4Inventory/)) — LLM-guided evolutionary program synthesis for automated inventory policy discovery (`arXiv:2609.08071`).
+- **[`CalculateSNRg_Python`](https://github.com/preetb1199/CalculateSNRg_Python)** — Python implementation of a grouped semi-coherent continuous-wave gravitational-wave search method.
+- **[`preetb1199.github.io`](https://github.com/preetb1199/preetb1199.github.io)** — Source repository for [www.preet-baxi.com](https://www.preet-baxi.com/).
 
 ---
 
