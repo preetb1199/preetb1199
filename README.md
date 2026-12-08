@@ -3,7 +3,7 @@
 **PhD Candidate in Physics & Scientific Computing — University of Michigan, Ann Arbor**
 Researching **AI Safety**, **Agentic AI & Runtime Security**, **Statistically Valid LLM Evaluation**, **Safety Post-Training & Verifiable-Reward RL**, and **Gravitational-Wave Data Analysis (LIGO Scientific Collaboration)**.
 
-[Website](https://www.preet-baxi.com/) · [Research Directory](https://www.preet-baxi.com/research/) · [Publications](https://www.preet-baxi.com/publications.html) · [Google Scholar](https://scholar.google.com/citations?user=dpuZ0_IAAAAJ) · [ACL Anthology](https://aclanthology.org/people/preet-baxi/) · [LinkedIn](https://www.linkedin.com/in/preet-baxi/) · [U-M Physics](https://lsa.umich.edu/physics/people/graduate-students/preetb.html) · [U-M MICDE](https://micde.umich.edu/member/preet-baxi/)
+[Website](https://www.preet-baxi.com/) · [CV (PDF)](https://www.preet-baxi.com/assets/Preet_Baxi_CV.pdf) · [Research Directory](https://www.preet-baxi.com/research/) · [Publications](https://www.preet-baxi.com/publications.html) · [Google Scholar](https://scholar.google.com/citations?user=dpuZ0_IAAAAJ) · [ACL Anthology](https://aclanthology.org/people/preet-baxi/) · [LinkedIn](https://www.linkedin.com/in/preet-baxi/) · [U-M Physics](https://lsa.umich.edu/physics/people/graduate-students/preetb.html) · [U-M MICDE](https://micde.umich.edu/member/preet-baxi/)
 
 ---
 
